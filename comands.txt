@@ -14,3 +14,12 @@ command for adding staged files to local repository
 
 >git commit -m "message"
 
+
+command for adding remote
+
+>git remote add name remote_path
+
+
+commad for listing remotes
+
+>git remote -v
