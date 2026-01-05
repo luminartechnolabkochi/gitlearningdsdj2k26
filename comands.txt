@@ -1,0 +1,16 @@
+command for initializing git in present working directory
+
+>git int
+
+command for listing untracked and modified files and folders
+
+>git status
+
+commad for adding all changes to statging area
+
+>git add -A
+
+command for adding staged files to local repository
+
+>git commit -m "message"
+
